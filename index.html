@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Validate and decode Indian company CIN and LLPIN numbers.">
+  <title>FileSure | CIN & LLPIN Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">File<span>Sure</span>.</a>
+    <span class="nav-label">Corporate Intelligence</span>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <span class="eyebrow">COMPANY IDENTIFICATION TOOLS</span>
+      <h1>Know what's behind<br>every company number.</h1>
+      <p>
+        Validate and decode Indian Corporate Identification
+        Numbers (CIN) and LLP Identification Numbers (LLPIN).
+      </p>
+    </section>
+
+    <section class="checker">
+
+      <div class="section-heading">
+        <div>
+          <h2>CIN & LLPIN Checker</h2>
+          <p>Enter one or more identification numbers below.</p>
+        </div>
+        <span class="format-label">BULK VALIDATION</span>
+      </div>
+
+      <label for="numberInput">Identification numbers</label>
+
+      <textarea
+        id="numberInput"
+        placeholder="Paste your numbers here, one per line...&#10;&#10;L17110MH1973PLC019786&#10;AAA-1234"
+        spellcheck="false"
+      ></textarea>
+
+      <div class="input-footer">
+        <span id="lineCount">0 entries</span>
+        <button id="clearBtn" class="text-button" type="button">
+          Clear all
+        </button>
+      </div>
+
+      <button id="validateBtn" class="primary-button" type="button">
+        Validate numbers <span>→</span>
+      </button>
+
+      <p class="privacy-note">
+        Your inputs are processed in your browser.
+        No account required.
+      </p>
+
+    </section>
+
+    <section id="resultsSection" class="results-section" hidden>
+
+      <div class="results-heading">
+        <div>
+          <h2>Validation results</h2>
+          <p id="summaryText"></p>
+        </div>
+        <button id="downloadBtn" class="secondary-button" type="button">
+          Download CSV ↓
+        </button>
+      </div>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <span>Total</span>
+          <strong id="totalCount">0</strong>
+        </div>
+        <div class="summary-card">
+          <span>Valid format</span>
+          <strong id="validCount">0</strong>
+        </div>
+        <div class="summary-card">
+          <span>Invalid</span>
+          <strong id="invalidCount">0</strong>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>IDENTIFICATION NUMBER</th>
+              <th>TYPE</th>
+              <th>VALIDATION</th>
+              <th>LISTING</th>
+              <th>STATE</th>
+              <th>YEAR</th>
+              <th>COMPANY TYPE</th>
+              <th>DETAILS</th>
+            </tr>
+          </thead>
+          <tbody id="resultsBody"></tbody>
+        </table>
+      </div>
+
+    </section>
+
+    <section class="information">
+      <h2>Understanding identification numbers</h2>
+      <div class="info-grid">
+        <article>
+          <h3>What is a CIN?</h3>
+          <p>
+            A Corporate Identification Number is a
+            21-character identifier assigned to an Indian company.
+          </p>
+        </article>
+        <article>
+          <h3>What is an LLPIN?</h3>
+          <p>
+            An LLP Identification Number identifies a
+            Limited Liability Partnership.
+          </p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>FileSure CIN Checker · Format validation tool</p>
+    <p>Format validation does not confirm official MCA registration.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
